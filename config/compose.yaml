@@ -1,0 +1,17 @@
+# Prices are made-up examples for the mock models.
+requests_per_minute: 6000
+attempts_per_target: 2
+attempt_timeout_s: 5
+total_timeout_s: 15
+routes:
+  chat:
+    - name: primary
+      base_url: http://mock-primary:9000/v1
+      model: mock-large
+      input_usd_per_mtok: 3.0
+      output_usd_per_mtok: 15.0
+    - name: fallback
+      base_url: http://mock-fallback:9000/v1
+      model: mock-small
+      input_usd_per_mtok: 0.5
+      output_usd_per_mtok: 2.0
